@@ -34,6 +34,7 @@ model EtapeData {
   next        String?
   copro       String[]
   besoins     Json
+  items       Json?
   createdAt   DateTime @default(now())
   updatedAt   DateTime @updatedAt
 
@@ -45,10 +46,12 @@ model EtapeData {
 model Tache {
   id          String   @id @default(cuid())
   titre       String
+  description String?
   ministereId String?
   etape       String
   assignee    String?
   priorite    String
+  echeance    String?
   statut      String
   createdAt   DateTime @default(now())
   updatedAt   DateTime @updatedAt

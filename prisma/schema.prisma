@@ -11,3 +11,47 @@ generator client {
 datasource db {
   provider = "postgresql"
 }
+
+model Ministere {
+  id        String   @id @default(cuid())
+  sigle     String   @unique
+  nom       String
+  status    String
+  etape     Int
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  etapeData EtapeData[]
+  taches    Tache[]
+}
+
+model EtapeData {
+  id          String   @id @default(cuid())
+  ministereId String
+  stepIndex   Int
+  status      String
+  notes       String?
+  next        String?
+  copro       String[]
+  besoins     Json
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  ministere Ministere @relation(fields: [ministereId], references: [id], onDelete: Cascade)
+
+  @@unique([ministereId, stepIndex])
+}
+
+model Tache {
+  id          String   @id @default(cuid())
+  titre       String
+  ministereId String?
+  etape       String
+  assignee    String?
+  priorite    String
+  statut      String
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  ministere Ministere? @relation(fields: [ministereId], references: [id], onDelete: SetNull)
+}

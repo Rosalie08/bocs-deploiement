@@ -1,0 +1,242 @@
+.bocs-app{font-family:'Segoe UI',Arial,sans-serif;background:#f0f2f5;color:#1a1a1a;min-height:100vh;font-size:13px}
+.bocs-app *{box-sizing:border-box}
+
+/* TOPBAR */
+.bocs-app .topbar{background:#004218;color:#fff;padding:0 20px;display:flex;align-items:center;height:52px;position:sticky;top:0;z-index:100}
+.bocs-app .logo{font-size:12px;font-weight:700;margin-right:24px;line-height:1.4;white-space:nowrap}
+.bocs-app .nav{display:flex;height:100%;flex:1}
+.bocs-app .nb{background:none;border:none;color:rgba(255,255,255,.7);padding:0 14px;font-size:13px;cursor:pointer;font-family:inherit;height:100%;border-bottom:3px solid transparent}
+.bocs-app .nb:hover{color:#fff;background:rgba(255,255,255,.08)}
+.bocs-app .nb.act{color:#fff;border-bottom-color:#FDBB11;font-weight:600}
+.bocs-app .tr{display:flex;gap:6px;align-items:center;margin-left:auto}
+.bocs-app .tbtn{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.25);padding:5px 10px;border-radius:6px;font-size:12px;cursor:pointer;font-family:inherit}
+.bocs-app .tbtn:hover{background:rgba(255,255,255,.25)}
+.bocs-app .tbtn-y{background:#FDBB11;color:#004218;border-color:#FDBB11;font-weight:700}
+.bocs-app .tbtn-r{background:#C0392B;color:#fff;border-color:#C0392B;font-weight:700}
+.bocs-app .abadge{background:#fff;color:#C0392B;border-radius:20px;font-size:10px;font-weight:700;padding:1px 5px;margin-left:3px}
+
+/* TOOLBAR */
+.bocs-app .toolbar{background:#fff;border-bottom:1px solid #e0e0e0;padding:8px 20px;display:none;align-items:center;gap:10px;flex-wrap:wrap}
+.bocs-app .toolbar.show{display:flex}
+.bocs-app .toolbar select{padding:5px 8px;border:1px solid #ddd;border-radius:6px;font-size:12px;font-family:inherit}
+.bocs-app .toolbar label{font-size:12px;color:#666}
+.bocs-app .add-btn{background:#004218;color:#fff;border:none;padding:6px 13px;border-radius:6px;font-size:12px;cursor:pointer;font-family:inherit;font-weight:600}
+
+/* VIEWS */
+.bocs-app .view{display:none;padding:16px 20px}
+.bocs-app .view.act{display:block}
+
+/* ── PILOTES VUE GLOBALE ── */
+.bocs-app .pstats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+.bocs-app .ps{background:#fff;border-radius:10px;padding:12px 14px;border:1px solid #e8e8e8}
+.bocs-app .ps-l{font-size:11px;color:#888;margin-bottom:2px}
+.bocs-app .ps-v{font-size:22px;font-weight:700}
+.bocs-app .ps-v.ok{color:#27500A}.bocs-app .ps-v.w{color:#C0392B}
+
+.bocs-app .pcards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-bottom:14px}
+.bocs-app .pcard{background:#fff;border:1.5px solid #e8e8e8;border-radius:10px;padding:12px;cursor:pointer;transition:all .15s}
+.bocs-app .pcard:hover{border-color:#004218}
+.bocs-app .pcard.sel{border-color:#004218;border-width:2px;box-shadow:0 2px 10px rgba(0,66,24,.1)}
+.bocs-app .pc-n{font-size:14px;font-weight:700;color:#004218;margin-bottom:2px}
+.bocs-app .pc-f{font-size:9.5px;color:#888;margin-bottom:7px;line-height:1.3}
+.bocs-app .pbdg{display:inline-block;font-size:10px;padding:2px 7px;border-radius:20px;font-weight:600;margin-bottom:6px}
+.bocs-app .b-act{background:#d5f5e3;color:#1a5c30}
+.bocs-app .b-pen{background:#fef5e7;color:#c0640a}
+.bocs-app .b-dep{background:#f2f3f4;color:#777}
+.bocs-app .pbar{display:flex;gap:3px;margin-bottom:5px}
+.bocs-app .pb{flex:1;height:5px;border-radius:3px}
+.bocs-app .pb-d{background:#004218}.bocs-app .pb-a{background:#639922}.bocs-app .pb-p{background:#e0e0e0}
+.bocs-app .pc-m{font-size:10px;color:#888}
+
+/* ── DETAIL PANEL ── */
+.bocs-app .dpanel{background:#fff;border:1px solid #e8e8e8;border-radius:12px;padding:16px;margin-bottom:14px}
+.bocs-app .dh{display:flex;align-items:center;gap:12px;padding-bottom:12px;border-bottom:1px solid #f0f0f0;margin-bottom:12px;flex-wrap:wrap}
+.bocs-app .dav{width:40px;height:40px;border-radius:50%;background:#c8e6c9;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#27500A;flex-shrink:0}
+.bocs-app .dn{font-size:15px;font-weight:700;color:#004218}
+.bocs-app .ds{font-size:11px;color:#888;margin-top:1px}
+.bocs-app .dhbtns{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+.bocs-app .dbtn{padding:5px 11px;border-radius:6px;font-size:11px;cursor:pointer;font-family:inherit;font-weight:600;border:none}
+.bocs-app .dbtn-g{background:#fff;border:1px solid #639922 !important;color:#639922}
+.bocs-app .dbtn-b{background:#004218;color:#fff}
+.bocs-app .dbtn-o{background:#E67E22;color:#fff}
+
+.bocs-app .counters{display:flex;gap:8px;margin-bottom:14px}
+.bocs-app .cnt{font-size:12px;padding:4px 12px;border-radius:20px;font-weight:600}
+.bocs-app .cnt-d{background:#EAF3DE;color:#27500A}
+.bocs-app .cnt-i{background:#FEF9E7;color:#c0640a}
+.bocs-app .cnt-t{background:#f0f2f5;color:#555}
+
+/* ── ACCORDION ── */
+.bocs-app .acc{margin-bottom:5px;border-radius:8px;overflow:hidden;border:1px solid #e0e0e0}
+.bocs-app .acc-h{display:flex;align-items:center;padding:10px 12px;cursor:pointer;gap:8px;transition:background .15s;user-select:none}
+.bocs-app .acc-h:hover{background:#f5f6fa}
+.bocs-app .acc-h.cur{background:#EAF3DE;border-left:3px solid #004218}
+.bocs-app .acc-h.don{background:#f8f9fa;border-left:3px solid #3B6D11}
+.bocs-app .acc-h.fut{background:#f8f9fa;border-left:3px solid #e0e0e0}
+.bocs-app .acc-num{width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;flex-shrink:0}
+.bocs-app .an-d{background:#3B6D11;color:#fff}
+.bocs-app .an-c{background:#004218;color:#fff}
+.bocs-app .an-f{background:#e0e0e0;color:#888}
+.bocs-app .acc-lbl{font-size:13px;font-weight:600;flex:1}
+.bocs-app .acc-tag{font-size:10px;padding:2px 8px;border-radius:20px}
+.bocs-app .at-d{background:#d5f5e3;color:#1a5c30}
+.bocs-app .at-c{background:#fef5e7;color:#c0640a}
+.bocs-app .at-f{background:#f2f3f4;color:#888}
+.bocs-app .acc-arr{font-size:10px;color:#aaa;transition:transform .2s}
+.bocs-app .acc-arr.op{transform:rotate(90deg)}
+.bocs-app .acc-body{display:none;background:#fff;border-top:1px solid #f0f0f0}
+.bocs-app .acc-body.op{display:block}
+
+/* ── CADRAGE FORM ── */
+.bocs-app .cform{padding:14px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bocs-app .cf{margin:0}
+.bocs-app .cf label{display:block;font-size:10px;color:#888;margin-bottom:4px;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.bocs-app .cf select,.bocs-app .cf input,.bocs-app .cf textarea{width:100%;padding:7px 10px;border:1px solid #ddd;border-radius:7px;font-family:inherit;font-size:12px;color:#1a1a1a;background:#fff}
+.bocs-app .cf textarea{resize:vertical;min-height:64px}
+.bocs-app .cf.full{grid-column:1/-1}
+.bocs-app .btags{display:flex;gap:4px;flex-wrap:wrap;margin-top:5px}
+.bocs-app .btag{font-size:10px;padding:2px 8px;border-radius:20px}
+.bocs-app .btag-m{background:#d5f5e3;color:#1a5c30}
+.bocs-app .btag-t{background:#f5f6fa;color:#555}
+.bocs-app .btag-s{background:#fdedec;color:#a32d2d}
+
+/* ── COPRO ── */
+.bocs-app .copro-box{margin:12px 14px 0;background:#f0faf5;border:1px solid #c8e6c9;border-radius:8px;padding:10px 12px}
+.bocs-app .copro-lbl{font-size:10px;font-weight:700;color:#004218;text-transform:uppercase;letter-spacing:.04em;margin-bottom:6px}
+.bocs-app .copro-tags{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:6px}
+.bocs-app .copro-tag{font-size:11px;padding:2px 9px;border-radius:20px;background:#e6f1fb;color:#185fa5}
+.bocs-app .copro-ta{width:100%;padding:6px 9px;border:1px solid #ddd;border-radius:6px;font-family:inherit;font-size:11px;resize:none;min-height:40px;margin-top:4px}
+
+/* ── RUBRIQUES TABLE ── */
+.bocs-app .rub-wrap{padding:12px 14px}
+.bocs-app .rub-row{display:grid;grid-template-columns:200px 1fr;gap:0;border-bottom:1px solid #f0f0f0;min-height:44px}
+.bocs-app .rub-row:last-child{border-bottom:none}
+.bocs-app .rub-left{display:flex;align-items:flex-start;gap:7px;padding:10px 10px 10px 0;border-right:1px solid #f0f0f0}
+.bocs-app .rub-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-top:3px}
+.bocs-app .rub-letter{display:inline-flex;width:20px;height:20px;border-radius:50%;background:#004218;color:#fff;font-size:9px;font-weight:700;align-items:center;justify-content:center;flex-shrink:0}
+.bocs-app .rub-name{font-size:12px;font-weight:600;color:#1a1a1a;line-height:1.3}
+.bocs-app .rub-resp{font-size:10px;color:#aaa;margin-top:1px}
+.bocs-app .rub-right{padding:8px 0 8px 12px;display:flex;flex-direction:column;gap:5px}
+
+/* TASK ITEM */
+.bocs-app .task-item{display:flex;align-items:center;gap:6px;padding:4px 8px;background:#f8f9fa;border-radius:6px;border:0.5px solid #e8e8e8}
+.bocs-app .task-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
+.bocs-app .task-title{font-size:11px;flex:1;color:#1a1a1a;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bocs-app .task-sel{padding:3px 6px;border:1px solid #ddd;border-radius:5px;font-size:10px;font-family:inherit;background:#fff;cursor:pointer;flex-shrink:0}
+.bocs-app .task-note-in{padding:3px 7px;border:1px solid #ddd;border-radius:5px;font-size:10px;font-family:inherit;flex:1;min-width:0;color:#1a1a1a}
+.bocs-app .task-note-in::placeholder{color:#bbb}
+.bocs-app .task-detach{background:none;border:none;color:#ddd;font-size:12px;cursor:pointer;flex-shrink:0;padding:0 2px}
+.bocs-app .task-detach:hover{color:#C0392B}
+.bocs-app .assoc-btn{font-size:10px;padding:3px 8px;border:1px dashed #aaa;color:#888;background:#fff;border-radius:5px;cursor:pointer;font-family:inherit;align-self:flex-start}
+.bocs-app .assoc-btn:hover{border-color:#004218;color:#004218}
+
+/* STEP FOOTER */
+.bocs-app .step-footer{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px;border-top:1px solid #f0f0f0;background:#fafafa}
+.bocs-app .sf label{display:block;font-size:10px;color:#888;margin-bottom:3px;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.bocs-app .sf input,.bocs-app .sf textarea{width:100%;padding:6px 9px;border:1px solid #ddd;border-radius:6px;font-family:inherit;font-size:11px}
+.bocs-app .sf textarea{resize:vertical;min-height:44px}
+
+/* FUTURE */
+.bocs-app .fut-body{padding:12px 14px}
+.bocs-app .fut-item{display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:1px solid #f8f8f8;opacity:.6}
+.bocs-app .fut-item:last-child{border-bottom:none}
+.bocs-app .fut-dot{width:6px;height:6px;border-radius:50%;background:#e0e0e0;flex-shrink:0}
+.bocs-app .fut-name{font-size:11px;color:#888;flex:1}
+.bocs-app .fut-resp{font-size:10px;color:#bbb}
+
+/* ── KANBAN ── */
+.bocs-app .kanban{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:start}
+.bocs-app .ch{display:flex;align-items:center;justify-content:space-between;padding:8px 12px;border-radius:8px 8px 0 0;font-size:12px;font-weight:600}
+.bocs-app .ch-todo{background:#f0f2f5;color:#555}
+.bocs-app .ch-doing{background:#FEF9E7;color:#c0640a}
+.bocs-app .ch-blocked{background:#FDEDEC;color:#a32d2d}
+.bocs-app .ch-done{background:#EAF3DE;color:#27500A}
+.bocs-app .cc{background:rgba(0,0,0,.1);padding:1px 6px;border-radius:20px;font-size:11px}
+.bocs-app .cb{background:#f8f9fa;border:1px solid #e0e0e0;border-top:none;border-radius:0 0 8px 8px;min-height:160px;padding:8px;display:flex;flex-direction:column;gap:6px}
+.bocs-app .cb.dov{background:#e8f5e9;border-color:#3B6D11}
+.bocs-app .ticket{background:#fff;border:0.5px solid #e0e0e0;border-radius:8px;padding:9px 11px;cursor:grab;border-left:3px solid #ddd;transition:box-shadow .15s}
+.bocs-app .ticket:hover{box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.bocs-app .ticket.dragging{opacity:.4;cursor:grabbing}
+.bocs-app .t-ph{border-left-color:#C0392B}.bocs-app .t-pm{border-left-color:#E67E22}.bocs-app .t-pb{border-left-color:#3B6D11}
+.bocs-app .th{display:flex;align-items:flex-start;justify-content:space-between;gap:5px;margin-bottom:5px}
+.bocs-app .tt{font-size:12px;font-weight:600;line-height:1.3;flex:1}
+.bocs-app .te{background:none;border:none;cursor:pointer;color:#bbb;font-size:13px;padding:0;line-height:1}
+.bocs-app .te:hover{color:#555}
+.bocs-app .ttags{display:flex;gap:3px;flex-wrap:wrap;margin-bottom:5px}
+.bocs-app .tag{font-size:10px;padding:1px 6px;border-radius:20px;font-weight:500}
+.bocs-app .tag-min{background:#e6f1fb;color:#185fa5}
+.bocs-app .tag-step{background:#EAF3DE;color:#27500A}
+.bocs-app .tag-ph{background:#FDEDEC;color:#a32d2d}.bocs-app .tag-pm{background:#FEF5E7;color:#c0640a}.bocs-app .tag-pb{background:#EAF3DE;color:#27500A}
+.bocs-app .tf{display:flex;align-items:center;justify-content:space-between;margin-top:3px}
+.bocs-app .ta{font-size:10px;color:#888}
+.bocs-app .td{font-size:10px;color:#888}
+.bocs-app .td.late{color:#C0392B;font-weight:600}
+.bocs-app .ec{text-align:center;color:#aaa;font-size:11px;font-style:italic;padding:16px 0}
+.bocs-app .spill{display:inline-block;padding:2px 7px;border-radius:20px;font-size:10px;font-weight:600}
+.bocs-app .sp-todo{background:#f0f2f5;color:#555}.bocs-app .sp-doing{background:#FEF9E7;color:#c0640a}
+.bocs-app .sp-blocked{background:#FDEDEC;color:#a32d2d}.bocs-app .sp-done{background:#EAF3DE;color:#27500A}
+
+/* ── BACKLOG ── */
+.bocs-app .blt{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.bocs-app .blt th{background:#004218;color:#fff;padding:10px 12px;font-size:12px;font-weight:600;text-align:left}
+.bocs-app .blt td{padding:9px 12px;font-size:12px;border-bottom:1px solid #f0f0f0;vertical-align:middle}
+.bocs-app .blt tr:last-child td{border-bottom:none}
+.bocs-app .blt tr:hover td{background:#f9fafb}
+
+/* ── REPORTING ── */
+.bocs-app .rstats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+.bocs-app .rst{background:#fff;border-radius:10px;padding:12px 14px;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.bocs-app .rst .sl{font-size:11px;color:#888;margin-bottom:2px}
+.bocs-app .rst .sv{font-size:22px;font-weight:700}
+.bocs-app .sv.w{color:#C0392B}.bocs-app .sv.ok{color:#27500A}
+.bocs-app .rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.bocs-app .rc{background:#fff;border-radius:10px;padding:15px;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.bocs-app .rc-t{font-size:13px;font-weight:600;margin-bottom:12px}
+.bocs-app .rb{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+.bocs-app .rb-n{font-size:12px;font-weight:600;color:#004218;min-width:90px}
+.bocs-app .rb-w{flex:1;height:7px;background:#f0f2f5;border-radius:4px;overflow:hidden}
+.bocs-app .rb-f{height:100%;background:#3B6D11;border-radius:4px;transition:width .4s}
+.bocs-app .rb-p{font-size:11px;color:#555;min-width:28px;text-align:right}
+
+/* ── MODALS ── */
+.bocs-app .mbg,.bocs-app .ambg,.bocs-app .fmbg{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:999;align-items:center;justify-content:center;display:flex}
+.bocs-app .modal{background:#fff;border-radius:12px;padding:22px;width:460px;max-width:95vw;max-height:88vh;overflow-y:auto}
+.bocs-app .modal h3{font-size:15px;font-weight:700;color:#004218;margin-bottom:14px}
+.bocs-app .mf{margin-bottom:11px}
+.bocs-app .mf label{display:block;font-size:12px;color:#555;margin-bottom:3px;font-weight:600}
+.bocs-app .mf input,.bocs-app .mf select,.bocs-app .mf textarea{width:100%;padding:7px 10px;border:1px solid #ddd;border-radius:6px;font-family:inherit;font-size:13px}
+.bocs-app .mf textarea{height:60px;resize:vertical}
+.bocs-app .mbtns{display:flex;gap:8px;justify-content:flex-end;margin-top:14px}
+.bocs-app .mbtns button{padding:7px 15px;border-radius:6px;font-size:13px;cursor:pointer;font-family:inherit;border:1px solid #ddd;background:#fff}
+.bocs-app .sav{background:#004218;color:#fff;border-color:#004218}
+.bocs-app .del{background:#FDEDEC;color:#C0392B;border-color:#C0392B;margin-right:auto}
+
+/* ALERT */
+.bocs-app .amod{background:#fff;border-radius:12px;width:500px;max-width:95vw;max-height:88vh;display:flex;flex-direction:column;overflow:hidden}
+.bocs-app .ahd{background:#004218;color:#fff;padding:14px 18px;display:flex;align-items:center;justify-content:space-between}
+.bocs-app .ahd h3{font-size:14px;font-weight:700}
+.bocs-app .acl{background:none;border:none;color:rgba(255,255,255,.7);font-size:20px;cursor:pointer}
+.bocs-app .abd{padding:16px 18px;overflow-y:auto;flex:1}
+.bocs-app .ast{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin:10px 0 5px}
+.bocs-app .ai{padding:7px 10px;border-radius:8px;font-size:12px;margin-bottom:4px;border-left:3px solid}
+.bocs-app .ai-l{background:#FDEDEC;border-color:#C0392B}.bocs-app .ai-t{background:#FEF9E7;border-color:#E67E22}
+.bocs-app .ai-b{background:#FDEDEC;border-color:#922b21}.bocs-app .ai-d{background:#EAF3DE;border-color:#3B6D11}
+.bocs-app .ai-n{font-weight:600;margin-bottom:1px}.bocs-app .ai-m{font-size:10px;color:#888}
+.bocs-app .aft{padding:12px 18px;border-top:1px solid #f0f0f0;display:flex;gap:8px;justify-content:flex-end}
+.bocs-app .embtn{background:#004218;color:#fff;border:none;padding:7px 16px;border-radius:7px;font-size:13px;cursor:pointer;font-family:inherit;font-weight:600}
+
+/* FOCUS */
+.bocs-app .fmod{background:#fff;border-radius:14px;width:820px;max-width:95vw;max-height:90vh;overflow-y:auto;padding:28px}
+.bocs-app .fch{display:flex;align-items:center;gap:14px;padding-bottom:16px;border-bottom:1.5px solid #f0f0f0;margin-bottom:18px}
+.bocs-app .fcav{width:52px;height:52px;border-radius:50%;background:#c8e6c9;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:700;color:#27500A;flex-shrink:0}
+.bocs-app .fcn{font-size:22px;font-weight:700;color:#004218}
+.bocs-app .fcs{font-size:13px;color:#888;margin-top:2px}
+.bocs-app .fsteps{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:18px}
+.bocs-app .fstep{padding:4px 10px;border-radius:20px;font-size:11px;font-weight:600}
+.bocs-app .fs-d{background:#d5f5e3;color:#1a5c30}.bocs-app .fs-a{background:#fef5e7;color:#c0640a}.bocs-app .fs-f{background:#f2f3f4;color:#888}
+.bocs-app .fcg{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.bocs-app .fct{font-size:11px;font-weight:700;color:#004218;text-transform:uppercase;letter-spacing:.07em;margin:14px 0 8px;padding-bottom:4px;border-bottom:1.5px solid #c8e6c9}
+.bocs-app .fcbi{display:flex;gap:7px;padding:6px 9px;border-radius:8px;background:#f5f6fa;font-size:12px;margin-bottom:4px}
+.bocs-app .fbd{width:6px;height:6px;border-radius:50%;flex-shrink:0;margin-top:3px}
+.bocs-app .fcnx{font-size:13px;padding:10px 12px;border-radius:0 8px 8px 0;border-left:2px solid #639922;background:#ebf5eb}
+.bocs-app .fcc{font-size:12px;padding:4px 11px;border-radius:20px;background:#e6f1fb;color:#185fa5;display:inline-block;margin:2px}
